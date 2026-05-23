@@ -1,0 +1,6 @@
+{
+  "name": "FinAI",
+  "description": "A premium, minimalist AI-powered financial expense tracker with dashboard insights, voice entry, and receipt scanning.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
